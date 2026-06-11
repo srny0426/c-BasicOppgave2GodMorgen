@@ -1,8 +1,8 @@
-﻿Console.Write("Name:    ");
+﻿// Get user name
+Console.Write("Type your name:    ");
 var userName = Console.ReadLine()!;
-// Console.Write("Age:     ");
-// int userAge = int.Parse(Console.ReadLine()!);
 
+// Get time of day
 string Time()
 {
     if (DateTime.Now.Hour >= 22 && DateTime.Now.Hour <= 6)
@@ -17,6 +17,8 @@ string Time()
         return "unknown time";
 
 }
+
+// Change greeting based on time of day
 string Message()
 {
     switch (Time())
@@ -34,4 +36,5 @@ string Message()
     }
 }
 
+// Print greeting
 Console.WriteLine(Message());
