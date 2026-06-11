@@ -2,6 +2,9 @@
 Console.Write("Type your name:    ");
 var userName = Console.ReadLine()!;
 
+// Print greeting
+Console.WriteLine(Message());
+
 // Get time of day
 string Time()
 {
@@ -35,6 +38,3 @@ string Message()
             return $"{userName}, what time is it?? I am confused";
     }
 }
-
-// Print greeting
-Console.WriteLine(Message());
