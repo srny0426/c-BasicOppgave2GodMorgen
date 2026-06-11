@@ -8,7 +8,7 @@ Console.WriteLine(Message());
 // Get time of day
 string Time()
 {
-    if (DateTime.Now.Hour >= 22 && DateTime.Now.Hour <= 6)
+    if (DateTime.Now.Hour >= 23 && DateTime.Now.Hour <= 4)
         return "night";
     else if (DateTime.Now.Hour >= 18)
         return "evening";
